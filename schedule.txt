@@ -1,0 +1,8 @@
+# Time,Frequency,Type,Payload,Contact
+# Message: optional 6th column = AI (yes/no, default yes). Photo: optional 6th = Caption.
+06:00,daily,message,Good morning!,Status Report
+07:00,daily,message,Gym jara hu,Status Report
+11:30,daily,message,Pahunch gaya office,Status Report
+14:30,daily,message,Lunch krra hu,Status Report
+19:30,daily,message,Dinner krra hu,Status Report
+20:15,daily,message,Pahunch gaya ghar,Status Report

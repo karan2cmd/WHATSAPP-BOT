@@ -1,0 +1,10 @@
+# Holidays: one date per line. Skip sending on these days.
+# Annual (every year): use MM-DD
+# Specific date only: use YYYY-MM-DD
+
+# Annual (every year)
+12-25
+01-26
+
+# Specific date only (example)
+# 2025-10-20
